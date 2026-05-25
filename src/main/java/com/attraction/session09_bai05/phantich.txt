@@ -1,0 +1,20 @@
+Phân tích JSON Log trong hệ thống Monitoring
+
+1. JSON log dễ parse và phân tích tự động
+
+- Log dạng JSON có cấu trúc rõ ràng theo key-value nên các hệ thống như ELK hoặc Datadog có thể tự động đọc và trích xuất dữ liệu.
+
+- Có thể dễ dàng lọc theo:
+  - level
+  - timestamp
+  - requestId
+  - serviceName
+  - errorCode
+
+- Hỗ trợ tạo dashboard và biểu đồ realtime.
+
+2. JSON log hỗ trợ truy vết và tìm kiếm nhanh
+
+- Khi hệ thống có hàng triệu dòng log, JSON giúp tìm kiếm cực nhanh theo field cụ thể thay vì phải đọc log text thủ công.
+
+- Kết hợp với MDC requestId giúp theo dõi toàn bộ luồng xử lý của một request xuyên suốt nhiều service trong kiến trúc Microservices.
